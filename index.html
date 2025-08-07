@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnicería Hermanos García - Colmenar Viejo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🥩 Carnicería Hermanos García</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Carnicería Hermanos García</h1>
+            <p>Tradición familiar desde 1985 en Colmenar Viejo</p>
+            <p>Carne fresca de la Sierra Norte de Madrid</p>
+            <a href="#productos" class="cta-button">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2>Nuestros Productos Frescos</h2>
+            
+            <!-- Filtros -->
+            <div class="filtros">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="res">Res</button>
+                <button class="filtro-btn" data-filter="cerdo">Cerdo</button>
+                <button class="filtro-btn" data-filter="pollo">Pollo</button>
+                <button class="filtro-btn" data-filter="embutidos">Embutidos</button>
+            </div>
+            
+            <!-- Grid de productos -->
+            <div class="productos-grid" id="productosGrid">
+                <!-- Los productos se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h3>Tradición Familiar</h3>
+                    <p>Somos Antonio y Manuel García, hermanos que continuamos la tradición familiar iniciada por nuestro padre en 1985. Nos especializamos en carne fresca de la Sierra Norte de Madrid.</p>
+                    <p>Nuestro compromiso es ofrecer productos de la más alta calidad, con un trato cercano y familiar que nos caracteriza.</p>
+                </div>
+                <div class="nosotros-stats">
+                    <div class="stat">
+                        <h3>39</h3>
+                        <p>Años de experiencia</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Carne fresca</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Clientes satisfechos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Calle Real, 45<br>28770 Colmenar Viejo, Madrid</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+34 91 845 12 34</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun-Vie: 8:00-20:00<br>Sáb: 8:00-15:00<br>Dom: Cerrado</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacto-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Mensaje" required></textarea>
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrito Flotante -->
+    <div class="carrito-flotante" id="carritoFlotante">
+        <div class="carrito-icono">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="carrito-contador" id="carritoContador">0</span>
+        </div>
+        <div class="carrito-dropdown" id="carritoDropdown">
+            <h3>Tu Carrito</h3>
+            <div class="carrito-items" id="carritoItems">
+                <p class="carrito-vacio">Tu carrito está vacío</p>
+            </div>
+            <div class="carrito-total" id="carritoTotal">Total: €0.00</div>
+            <button class="checkout-btn" id="checkoutBtn">Realizar Pedido por WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Notificaciones -->
+    <div class="notificaciones" id="notificaciones"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Carnicería Hermanos García. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
